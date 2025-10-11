@@ -1,14 +1,30 @@
 #include <stdio.h>
 
 void main(){
-	char a;
-	printf("write a single charector :");
-	scanf("%c", &a);
-	if(a == 'a', 'e', 'i', 'o', 'u'){
-		printf("given charector is vowel");
+	int m;
+	printf("enter your marks : ");
+	scanf("%d", &m );
+	
+	if(m / 100 == 0){
+		
+		if(m >= 75)
+	    	printf("Distingtion");
+	    	
+		else if(m > 65)
+	    	printf("first class");
+	    	
+	    else if(m > 55)
+	    	printf("Second Class");
+	    	
+		else if(m >= 40)
+	    	printf("Pass Class");
+	    	
+		else{
+			printf("fail");
+		}
 	}
 	else{
-		printf("given charector is constant");
+		printf("enter a valid marks");
 	}
-	
+
 }

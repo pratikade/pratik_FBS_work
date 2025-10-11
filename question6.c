@@ -1,14 +1,23 @@
 #include <stdio.h>
 
 void main(){
-	char a;
-	printf("write a single charector :");
-	scanf("%c", &a);
-	if(a >= 'A' && a<= 'Z'){
-		printf("given charector is UPPER CASE");
-	}
-	else{
-		printf("given charector is lower case");
+	int a;
+	printf("enter a number : ");
+	scanf("%d", &a);
+	
+	if(a % 3 == 0 || a % 5 == 0){
+		
+		if(a%3 != 0 && a%5 == 0){
+			printf("divisible by 5 not by 3");
+		}
+		else if(a%3 == 0 && a%5 != 0){
+			printf("divisible by 3 not by 5");
+		}else{
+			printf("divisible by BOTH");
+		}
+		
+	}else{
+		printf("divisible by NONE");
 	}
 	
 }

@@ -1,25 +1,21 @@
 #include <stdio.h>
 
-
-
+//Child (age < 12),Teenager (12–19),Adult (20–59),Senior (60 and above)
 void main(){
-	int a , da, ta, hra ;
-	printf("write a number :");
-	scanf("%d", &a);
-	if(a <= 5000){
-		da = (a * 10 )/100;
-		ta = (a * 20 )/100;
-		hra = (a * 25 )/100;
-		printf("ta : %d ,ta :  %d, hra : %d",  da, ta, hra);
-		printf("\ntotal sallary is : %d", a + da + ta + hra);
-		
-	}
-	else{
-		da = (a * 15 )/100;
-		ta = (a * 25 )/100;
-		hra = (a * 30 )/100;
-		printf("ta : %d ,ta :  %d, hra : %d",  da, ta, hra);
-		printf("\ntotal sallary is : %d", a + da + ta + hra);
-	}
 	
+	int age;
+	printf("enter a age : ");
+	scanf("%d", &age);
+	
+	if(age<12)
+    	printf("Child");
+	
+	else if(age>=12 && age<=19)
+    	printf("Teenager");
+	
+	else if(age>=20 && age<=59)
+    	printf("Adult");
+	
+	else
+    	printf("Senior");
 }
